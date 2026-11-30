@@ -13,7 +13,7 @@
 > [⬇️Download Latest Release](https://github.com/mashukui/youtube_user/releases/) | [🎬Video Demo](https://www.bilibili.com/video/BV1suDUBuEoi/) | [🏠Homepage](https://mashukui.github.io/youtube_user/) | [💳Purchase Access](https://mgnb.pro/product/youtube_user)
 
 <p align="center">
-  <a href="README.md">简体中文 README</a> | <a href="README.en.md">English README</a>
+  <a href="README.md">简体中文</a> | <a href="README.en.md">English</a>
 </p>
 
 # 1. Background

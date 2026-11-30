@@ -13,7 +13,7 @@
 > [⬇️下载最新版](https://github.com/mashukui/youtube_user/releases/) | [🎬使用演示](https://www.bilibili.com/video/BV1suDUBuEoi/) | [🏠产品主页](https://mashukui.github.io/youtube_user/) | [💳开通使用](https://mgnb.pro/product/youtube_user)
 
 <p align="center">
-<a href="README.md">简体中文 README</a> | <a href="README.en.md">English README</a>
+<a href="README.md">简体中文</a> | <a href="README.en.md">English</a>
 </p>
 
 # 一、背景分析
