@@ -1,6 +1,6 @@
 <div align="center">
 
-# youtube_user
+# youtube_user —— YouTube Influencer Finder
 
 [![Release](https://img.shields.io/github/v/release/mashukui/youtube_user?style=flat)](https://github.com/mashukui/youtube_user/releases) [![Last Update](https://img.shields.io/github/release-date/mashukui/youtube_user?style=flat)](https://github.com/mashukui/youtube_user/releases) ![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS-blue?style=flat)
 
