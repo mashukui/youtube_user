@@ -6,6 +6,8 @@
 
 </div>
 
+> ⚠️ **This repository is no longer maintained. Its features have been merged into [youtube_one_spider](https://github.com/mashukui/youtube_one_spider), an all-in-one YouTube collection tool with more features and active maintenance. Use the aggregate version instead.**
+
 > 🔥 YouTube influencer discovery tool - an efficiency tool for global brands and cross-border marketing teams.
 >
 > 💡 Features: ✅ filter influencers by keyword ✅ filter by country/region ✅ filter by subscriber range

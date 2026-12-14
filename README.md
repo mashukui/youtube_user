@@ -6,6 +6,8 @@
 
 </div>
 
+> ⚠️ **本仓库已停止更新。相关功能已整合进 [YouTube 聚合采集软件 youtube_one_spider](https://github.com/mashukui/youtube_one_spider)，功能更全面、维护更及时，推荐使用聚合版**。
+
 > 🔥 YouTube红人采集神器 - 出海品牌必备效率提升工具
 > 
 > 💡 功能支持：✅根据关键词筛选红人 ✅根据国家地区筛选红人 ✅根据粉丝数范围筛选红人
