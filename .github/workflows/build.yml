@@ -1,11 +1,7 @@
 name: Build Executable
 
 on:
-  push:
-    branches: [main]
-    tags:
-      - 'v*'
-  workflow_dispatch:      # 允许手动触发
+  workflow_dispatch:      # 手动触发；旧软件已下架，不再随 README 改动自动构建
 
 jobs:
   build-windows:
