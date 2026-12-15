@@ -2,17 +2,17 @@
 
 # youtube_user —— YouTube Influencer Finder
 
-[![Release](https://img.shields.io/github/v/release/mashukui/youtube_user?style=flat)](https://github.com/mashukui/youtube_user/releases) [![Last Update](https://img.shields.io/github/release-date/mashukui/youtube_user?style=flat)](https://github.com/mashukui/youtube_user/releases) ![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS-blue?style=flat)
+[![Release](https://img.shields.io/github/v/release/mashukui/youtube_one_spider?style=flat)](https://github.com/mashukui/youtube_one_spider/releases/) [![Last Update](https://img.shields.io/github/release-date/mashukui/youtube_one_spider?style=flat)](https://github.com/mashukui/youtube_one_spider/releases/) ![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS-blue?style=flat)
 
 </div>
 
-> ⚠️ **This repository is no longer maintained. Its features have been merged into [youtube_one_spider](https://github.com/mashukui/youtube_one_spider), an all-in-one YouTube collection tool with more features and active maintenance. Use the aggregate version instead.**
+> ⚠️ **This software has been discontinued. Its features are now part of [youtube_one_spider](https://github.com/mashukui/youtube_one_spider), an all-in-one YouTube collection tool with more features and active maintenance. Use the aggregate version instead.**
 
 > 🔥 YouTube influencer discovery tool - an efficiency tool for global brands and cross-border marketing teams.
 >
 > 💡 Features: ✅ filter influencers by keyword ✅ filter by country/region ✅ filter by subscriber range
 >
-> [⬇️Download Latest Release](https://github.com/mashukui/youtube_user/releases/) | [🎬Video Demo](https://www.bilibili.com/video/BV1suDUBuEoi/) | [🏠Homepage](https://mashukui.github.io/youtube_user/) | [💳Purchase Access](https://mgnb.pro/product/youtube_user)
+> [⬇️Download Aggregate Version](https://github.com/mashukui/youtube_one_spider/releases/) | [🎬Aggregate Demo](https://www.bilibili.com/video/BV1oUC1zEEsu/) | [🏠Aggregate Homepage](https://mashukui.github.io/youtube_one_spider/) | [💳Purchase Aggregate Version](https://mgnb.pro/product/youtube)
 
 <p align="center">
   <a href="README.md">简体中文</a> | <a href="README.en.md">English</a>
@@ -228,9 +228,9 @@ Keywords decide what kind of content creators you want to find. Country decides 
 
 # 4. Demo Video
 
-Full software demo: [YouTube influencer collection software demo](https://www.bilibili.com/video/BV1suDUBuEoi/)
+Full software demo: [YouTube influencer collection software demo](https://www.bilibili.com/video/BV1oUC1zEEsu/)
 
-# 5. Pricing
+# 5. Pricing (legacy — no longer sold)
 
 ## 5.1 Account Plans
 
@@ -243,7 +243,7 @@ Quarterly pass: valid for 3 months, 349 CNY. Suitable for medium-term collection
 Yearly pass: valid for 1 year, 799 CNY. Suitable for long-term use.
 ```
 
-Purchase page: https://mgnb.pro/product/youtube_user
+Aggregate purchase page: https://mgnb.pro/product/youtube
 
 ## 5.2 One Device, One License
 
@@ -255,7 +255,7 @@ Only one software instance is allowed on one computer. Multiple concurrent insta
 
 ## 5.4 Maintenance
 
-The software is independently developed and maintained by the author, with long-term updates. During the license period, all future versions are freely available on [GitHub Releases](https://github.com/mashukui/youtube_user/releases).
+The software is independently developed and maintained by the author, with long-term updates. During the license period, all future versions are freely available on [GitHub Releases](https://github.com/mashukui/youtube_one_spider/releases/).
 
 # 6. Changelog
 
@@ -265,11 +265,11 @@ The software is independently developed and maintained by the author, with long-
 | v2.0 | 2026-04-10 | Switched to the official YouTube Data API v3; added user registration entry |
 | v1.8 | 2026-03-24 | Fixed the "channel icon not detected" issue |
 
-> For the full release history, see [Releases](https://github.com/mashukui/youtube_user/releases)
+> For the aggregate release history, see [Releases](https://github.com/mashukui/youtube_one_spider/releases/)
 
-# 7. Get the Software
+# 7. Get the Aggregate Version
 
-Reply `爬油管博主` in the WeChat official account `老男孩的平凡之路` to get the latest software package. [Download directly here](https://github.com/mashukui/youtube_user/releases)
+Reply `油管` in the WeChat official account `老男孩的平凡之路` to get the aggregate software package. [Download the aggregate version here](https://github.com/mashukui/youtube_one_spider/releases/)
 
 <img width="573" height="196" alt="二维码-公众号放底部v4" src="https://github.com/user-attachments/assets/19cd7f46-dc67-4b65-a176-f5000dfaed1b" />
 

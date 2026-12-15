@@ -2,17 +2,17 @@
 
 # YouTube红人采集软件 · YouTube Influencer Finder
 
-[![Release](https://img.shields.io/github/v/release/mashukui/youtube_user?style=flat)](https://github.com/mashukui/youtube_user/releases) [![最近更新](https://img.shields.io/github/release-date/mashukui/youtube_user?style=flat)](https://github.com/mashukui/youtube_user/releases) ![平台](https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-Windows%20%7C%20macOS-blue?style=flat)
+[![Release](https://img.shields.io/github/v/release/mashukui/youtube_one_spider?style=flat)](https://github.com/mashukui/youtube_one_spider/releases/) [![最近更新](https://img.shields.io/github/release-date/mashukui/youtube_one_spider?style=flat)](https://github.com/mashukui/youtube_one_spider/releases/) ![平台](https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-Windows%20%7C%20macOS-blue?style=flat)
 
 </div>
 
-> ⚠️ **本仓库已停止更新。相关功能已整合进 [YouTube聚合采集软件（youtube_one_spider）](https://github.com/mashukui/youtube_one_spider)，功能更全面、维护更及时，推荐使用聚合版**。
+> ⚠️ **本软件已下架，功能已整合进 [YouTube 聚合采集软件 youtube_one_spider](https://github.com/mashukui/youtube_one_spider)，功能更全面、维护更及时，推荐使用聚合版**。
 
 > 🔥 YouTube红人采集神器 - 出海品牌必备效率提升工具
 > 
 > 💡 功能支持：✅根据关键词筛选红人 ✅根据国家地区筛选红人 ✅根据粉丝数范围筛选红人
 > 
-> [⬇️下载最新版](https://github.com/mashukui/youtube_user/releases/) | [🎬使用演示](https://www.bilibili.com/video/BV1suDUBuEoi/) | [🏠产品主页](https://mashukui.github.io/youtube_user/) | [💳开通使用](https://mgnb.pro/product/youtube_user)
+> [⬇️下载聚合版](https://github.com/mashukui/youtube_one_spider/releases/) | [🎬聚合版演示](https://www.bilibili.com/video/BV1oUC1zEEsu/) | [🏠聚合版主页](https://mashukui.github.io/youtube_one_spider/) | [💳开通聚合版](https://mgnb.pro/product/youtube)
 
 <p align="center">
 <a href="README.md">简体中文</a> | <a href="README.en.md">English</a>
@@ -200,9 +200,9 @@ ____
 
 关键词决定找什么内容的博主，国家决定找哪个市场的博主，粉丝数决定找什么级别的博主。三个条件配合使用，才能精准锁定目标，节省时间和成本。
 # 四、演示视频
-软件使用过程完整演示视频：[【爬虫演示】油管红人采集软件](https://www.bilibili.com/video/BV1suDUBuEoi/)
+聚合版演示视频：[YouTube 聚合采集软件演示](https://www.bilibili.com/video/BV1oUC1zEEsu/)
 
-# 五、付费说明
+# 五、付费说明（旧版已停售）
 ## 4.1 账号说明
 费用如下：
 ```python
@@ -211,7 +211,7 @@ ____
 季卡：使用期限3个月，349元。适合中期采集需求
 年卡：使用期限1年，799元。适合长期采集需求
 ```
-开通入口：https://mgnb.pro/product/youtube_user
+聚合版开通入口：https://mgnb.pro/product/youtube
 
 ## 4.2 一机一码
 为防止软件被恶意转卖，采用一机一码机制，一个账号只能在一台电脑运行、不可多电脑运行。如需更换设备，请联系[公众号「老男孩的平凡之路」](https://github.com/mashukui/mashukui/blob/main/wechat2.png)后台申请解绑，处理后即可在新电脑登录使用。
@@ -220,7 +220,7 @@ ____
 一台电脑仅允许运行一个软件，不支持软件多开。
 
 ## 4.4 软件维护
-软件由本人独立原创开发，长期维护更新，提供稳定运行。授权有效期内，后续版本通过 [GitHub Releases](https://github.com/mashukui/youtube_user/releases) 免费更新。
+软件由本人独立原创开发。旧版已下架，旧版授权用户可继续使用；新功能请使用 [YouTube 聚合采集软件](https://github.com/mashukui/youtube_one_spider)。
 
 # 六、更新日志
 
@@ -230,10 +230,10 @@ ____
 | v2.0 | 2026-04-10 | 改为 YouTube Data API v3 官方接口模式；新增用户注册入口 |
 | v1.8 | 2026-03-24 | 修复“频道图标未检测到”问题 |
 
-> 完整更新历史见 [Releases](https://github.com/mashukui/youtube_user/releases)
+> 聚合版更新历史见 [Releases](https://github.com/mashukui/youtube_one_spider/releases/)
 
-# 七、软件获取
-公众号"**老男孩的平凡之路**"，后台回复"**爬油管博主**"获取最新版软件安装包。[点这里直接下载](https://github.com/mashukui/youtube_user/releases)
+# 七、软件获取（已迁移）
+公众号"**老男孩的平凡之路**"，后台回复"**油管**"获取聚合版软件安装包。[点这里直接下载](https://github.com/mashukui/youtube_one_spider/releases/)
 
 <img width="573" height="196" alt="二维码-公众号放底部v4" src="https://github.com/user-attachments/assets/2ecd3416-446b-47b2-8378-3887a248b4a7" />
 
