@@ -255,7 +255,7 @@ Only one software instance is allowed on one computer. Multiple concurrent insta
 
 ## 5.4 Maintenance
 
-The software is independently developed and maintained by the author, with long-term updates. During the license period, all future versions are freely available on [GitHub Releases](https://github.com/mashukui/youtube_one_spider/releases/).
+The software was independently developed by the author. The standalone version is discontinued; existing licenses remain valid, and new features are available in [youtube_one_spider](https://github.com/mashukui/youtube_one_spider).
 
 # 6. Changelog
 
